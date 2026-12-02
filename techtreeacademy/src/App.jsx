@@ -53,13 +53,43 @@ function App() {
               onClick={navigateTo('about')}
             >
               About Us
-            </a>
+                      </a>
+                      <a
+                          href="/#blogs"
+                          className="nav-link"
+                      
+                      >
+                          Blogs
+                      </a>
+        
+                  <a
+                      href="/#courses"
+                      className="nav-link"
+
+                  >
+                      Courses
+                      </a>
+
+                      <a
+                          href="/#services"
+                          className="nav-link"
+
+                      >
+                          Services
+                      </a>
+
+                      <a
+                          href="#contact-us"
+                          className="nav-link"
+
+                      >
+                          Contact Us
+                      </a>
+
+
           </nav>
 
-          <button type="button" className="header-cta">
-            Visit YouTube Channel ↗
-          </button>
-        </div>
+          </div>
       </header>
 
       {activePage === 'about' ? (
