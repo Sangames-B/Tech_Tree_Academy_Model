@@ -186,7 +186,7 @@ function App() {
           <div className="hero-grid">
             <div className="hero-content">
               <h1 className="hero-title">
-                 We help you learn Cloud &amp; AI through practical training and become confident in using these technolgies
+                 We help you learn <span>Cloud &amp; AI</span> through practical training and become confident in using these technolgies
                     in real-world situations.
               </h1>
 
