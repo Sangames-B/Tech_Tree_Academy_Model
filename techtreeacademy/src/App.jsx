@@ -203,7 +203,7 @@ function App() {
       {/* What We Do Section */}
       <section id="about" className="what-we-do">
         <div className="container">
-        <span className="section-label">✦ What we Provide</span>
+        <span className="section-label">✦ What We Provide</span>
           <div className="features-grid">
             <div className="feature-card">
               <div className="feature-number">01</div>
@@ -238,10 +238,9 @@ function App() {
                       <section className="about-principles">
                           <div className="container">
                               <p className="principles-eyebrow">
-                                  <span className="principles-eyebrow-icon" aria-hidden="true">✦</span>
-                                  WHAT WE STAND FOR
+                                 ✦ What We Stand For
                               </p>
-                              <h2 className="principles-title">Our Educational &amp; Leadership Principles</h2>
+                              <h2 className="principles-title">Our Principles Behind What We Do</h2>
                               <p className="principles-subtitle">
                                   Effective technical education demands visual clarity, uncompromising integrity,
                                   thoughtful structure and open accessibility - four core pillars that shape every

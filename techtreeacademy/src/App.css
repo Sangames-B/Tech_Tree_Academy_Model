@@ -5,7 +5,7 @@
 }
 
 .container {
-    max-width: 1400px;
+    max-width: 1000px;
     margin:0;
     padding:0px 30px 0px 30px;
     width: 100%;
@@ -337,12 +337,34 @@
 }
 
 /* ============================================
+   What we Stand For Section
+   ============================================ */
+section.about-principles {
+    background-color: var(--bg-subtle);
+    padding: 50px 0 80px;
+}
+p.principles-eyebrow {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--teal);
+    margin-bottom: 20px;
+}
+
+h2.principles-title {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: var(--text-h);
+    margin-bottom: 10px;
+}
+/* ============================================
    FREE COURSE LIBRARY & CTA SECTION
    ============================================ */
-
 .course-library-section {
-  background-color: var(--bg-subtle);
-  padding: 72px 0 80px;
+    background-color: var(--bg-subtle);
+    padding: 72px 0 80px;
 }
 
 .section-description {
