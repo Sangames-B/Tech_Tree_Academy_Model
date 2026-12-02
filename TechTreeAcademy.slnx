@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TechTreeAcademy/techtreeacademy.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
