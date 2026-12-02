@@ -40,9 +40,21 @@
   flex-shrink: 0;
 }
 
+.logo-text p {
+    margin: 0px;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+.logo-bold {
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--text-h);
+    letter-spacing: -0.01em;
+}
 .logo-icon img {
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height:60px;
     margin-right: 0;
     padding: 0;
 }
