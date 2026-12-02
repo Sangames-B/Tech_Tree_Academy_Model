@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import LogoImage from './assets/TechTreeAcademy_NoBg.png'
+import Logo from './assets/Logo.png'
 import AboutUs from './AboutUs'
 
 function getPageFromPath(pathname) {
@@ -36,7 +37,6 @@ function App() {
         <div className="container header-container">
           <a href="/" className="logo" onClick={navigateTo('home')}>
                       <span className="logo-icon"><img src={LogoImage} alt="LogoImage" /></span>
-                      <span className="logo-text">Tech Tree<p>Academy</p></span>
           </a>
 
           <nav className="nav">
@@ -103,7 +103,7 @@ function App() {
             </div>
 
             <div className="hero-media">
-             <img src={LogoImage} alt="LogoImage" />
+             <img src={Logo} alt="LogoImage" />
             </div>
           </div>
         </div>
