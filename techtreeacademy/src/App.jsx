@@ -36,7 +36,7 @@ function App() {
         <div className="container header-container">
           <a href="/" className="logo" onClick={navigateTo('home')}>
                       <span className="logo-icon"><img src={LogoImage} alt="LogoImage" /></span>
-                      <span className="logo-text"><strong>TechTree</strong>Academy</span>
+                      <span className="logo-text"><strong>TechTree</strong> <br></br>Academy</span>
           </a>
 
           <nav className="nav">
