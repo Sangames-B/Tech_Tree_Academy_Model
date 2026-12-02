@@ -203,24 +203,20 @@ function App() {
       {/* What We Do Section */}
       <section id="about" className="what-we-do">
         <div className="container">
-          <span className="section-label label-mixed">What we Do</span>
-          <h2 className="section-title">
-            Learn for the exam. Build for the real world.
-          </h2>
-
+        <span className="section-label">✦ What we Provide</span>
           <div className="features-grid">
             <div className="feature-card">
               <div className="feature-number">01</div>
-              <h3>Real World Industry Examples</h3>
+              <h3>Corporate Trainings</h3>
               <p>
-                Learn from practical scenarios shaped by training teams—not just
+                Learn from practical scenarios shaped by training teams— not just
                 reading slides.
               </p>
             </div>
 
             <div className="feature-card">
               <div className="feature-number">02</div>
-              <h3>Structured Exam Roadmaps</h3>
+              <h3>Cloud &amp; AI Courses</h3>
               <p>
                 Know what to learn, in what order, and how it connects to your
                 certification.
@@ -229,7 +225,7 @@ function App() {
 
             <div className="feature-card">
               <div className="feature-number">03</div>
-              <h3>Concise and Real World Instruction</h3>
+              <h3>Workshops</h3>
               <p>
                 Get focused lessons, useful notes, and clear explanations. Make
                 every hour count.
