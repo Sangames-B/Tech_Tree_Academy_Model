@@ -186,31 +186,9 @@ function App() {
           <div className="hero-grid">
             <div className="hero-content">
               <h1 className="hero-title">
-                Cloud and AI certification training made for real-world clarity and confidence.
+                 We help you learn Cloud &amp; AI through practical training and become confident in using these technolgies
+                    in real-world situations.
               </h1>
-
-              <div className="hero-description">
-                  <p>Build confidence in Cloud &amp; AI. <br></br>
-                     - Roadmaps that helps you understand with clarity
-                    </p>
-
-              </div>
-
-              <div className="hero-buttons">
-                <button type="button" className="btn-primary">
-                  Watch Free Courses →
-                 </button>
-
-                 <a
-                     href="/about-us"
-                     className={`choose-us${activePage === 'about' ? ' active' : ''}`}
-                      onClick={navigateTo('about')}
-                  >
-                     <button type="button" className="btn-secondary">
-                         Why Choose Us
-                      </button>
-                    </a>
-              </div>
 
          
             </div>

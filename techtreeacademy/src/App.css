@@ -172,22 +172,24 @@
 
     .hero-media img {
         display: block;
-        width: 100%;
-        max-width: 500px;
+        width: 70%;
+        max-width: 450px;
         min-height: 450px;
         height: auto;
         object-fit: contain;
+        margin-right: -50rem;
     }
 
 
 .hero-title {
-  font-size: 46px;
-  font-weight: 800;
-  line-height: 1.12;
-  color: var(--text-h);
-  padding-top: 0;
-  letter-spacing: -0.025em;
-  margin: 0;
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.12;
+    color: var(--text-h);
+    padding-top: 0;
+    letter-spacing: -0.025em;
+    margin: 0;
+    width: 170%;
 }
 
 .hero-description {
