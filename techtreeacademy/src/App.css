@@ -342,13 +342,16 @@
 section.about-principles {
     background-color: var(--bg-subtle);
     padding: 50px 0 80px;
+    text-transform: none;
 }
+
 p.principles-eyebrow {
     font-size: 20px;
     font-weight: 700;
     letter-spacing: 0;
     color: var(--teal);
     margin-bottom: 20px;
+    text-transform: none;
 }
 
 h2.principles-title {
@@ -359,6 +362,7 @@ h2.principles-title {
     color: var(--text-h);
     margin-bottom: 10px;
 }
+
 /* ============================================
    FREE COURSE LIBRARY & CTA SECTION
    ============================================ */
