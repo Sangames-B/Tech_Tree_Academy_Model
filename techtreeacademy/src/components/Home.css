@@ -238,6 +238,13 @@ h2.principles-title {
   flex-direction: column;
 }
 
+.principle-card > div:first-child {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
 .principle-icon {
   width: 40px;
   height: 40px;
@@ -246,15 +253,17 @@ h2.principles-title {
   justify-content: center;
   background-color: var(--bg-subtle);
   border-radius: 50%;
-  margin-bottom: 16px;
   color: var(--teal);
+  flex-shrink: 0;
 }
 
 .principle-card-title {
   font-size: 18px;
   font-weight: 700;
   color: var(--text-h);
-  margin: 0 0 12px 0;
+  margin: 0;
+  align-self: center;
+  margin-top:-17px;
 }
 
 .principle-list {

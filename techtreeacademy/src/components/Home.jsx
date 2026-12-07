@@ -2,7 +2,7 @@ import './Home.css'
 
 const PRINCIPLES = [
     {
-        title: 'Clarity Over Complexity',
+        title: 'Visual First',
         icon: (
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="7.5" cy="15.5" r="5.5" />
@@ -11,26 +11,26 @@ const PRINCIPLES = [
             </svg>
         ),
         points: [
-            'Complex Cloud and AI concepts become simple when explained visually.',
-            'Every lesson connects technical definitions to real-world workplace scenarios.',
-            'We prioritize genuine understanding over passive slide-reading.',
+            'Complex concepts made interesting through explaining with clear visuals.',
+            'Every lesson connects technical definitions directly to practical workplace scenarios.',
+            'Conceptual understanding comes first, replacing passive slide-reading with clear frameworks.',
         ],
     },
     {
-        title: 'Knowledge-First Approach',
+        title: 'Uncompromised Standards',
         icon: (
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
             </svg>
         ),
         points: [
-            'Real certification readiness comes from sound judgment, not memorized answers.',
-            'Our courses focus on building strong subject knowledge through structured and practical learning.',
-            'Every module is designed to closely align with official exam objectives.',
+            'Real readiness comes from sound practical understanding rather than memorized answers.',
+            'Learning centers around building strong subject knowledge through structured, practical engagement.',
+            'Each module aligns closely with official objectives and industry standards.',
         ],
     },
     {
-        title: 'Purpose-Built Curriculum',
+        title: 'Structured Progression',
         icon: (
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="12" cy="12" r="10" />
@@ -39,13 +39,13 @@ const PRINCIPLES = [
             </svg>
         ),
         points: [
-            'Each video is paced deliberately so foundational ideas click before advancing.',
-            'Topics are organized in a logical sequence that prevents beginners getting overwhelmed.',
-            'Every course is crafted from scratch to make dependable lessons designed for lasting retention.',
+            'Lessons are paced progressively to make foundational concepts clear before advancing.',
+            'Topics follow a logical sequence that prevents learners from feeling overwhelmed.',
+            'Content is defined from the ground up into structured progressions for lasting retention.',
         ],
     },
     {
-        title: 'Accessible, Structured Learning',
+        title: 'Practical Outcomes',
         icon: (
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="12" cy="12" r="10" />
@@ -54,9 +54,9 @@ const PRINCIPLES = [
             </svg>
         ),
         points: [
-            'Quality Cloud and AI education should have a clear, welcoming starting point.',
-            'Each course follows a logical, step-by-step path with zero unnecessary complexity.',
-            'Free, complete video courses on YouTube lets you learn at your own pace.',
+            'Every learning experience is designed to turn new concepts into measurable skill growth.',
+            'Concepts are presented in a structured path by focusing purely on what matters.',
+            'Guided learning designed to support steady progress towards creating solutions with technical clarity.',
         ],
     },
 ]
@@ -148,17 +148,21 @@ export default function Home({ Logo }) {
                     </p>
                     <h2 className="principles-title">Our Principles Behind What We Do</h2>
                     <p className="principles-subtitle">
-                        Effective technical education demands visual clarity, uncompromising integrity,
-                        thoughtful structure and open accessibility - four core pillars that shape every
-                        single video course we release so learners can move from foundational concepts to
-                        real-world confidence without shortcuts.
+                        Effective technical education demands visual clarity, deep integrity,
+                        thoughtful structure, and measurable impact.
+                        These four core pillars shape every learning experience we build; from Cloud and AI video
+                        courses to live workshops and corporate trainings. Helping teams
+                        and individuals move from understanding foundational concepts to creating solutions
+                        with industry standards.
                     </p>
 
                     <div className="principles-grid">
                         {PRINCIPLES.map((item) => (
                             <div key={item.title} className="principle-card">
-                                <div className="principle-icon">{item.icon}</div>
-                                <h3 className="principle-card-title">{item.title}</h3>
+                                <div>
+                                    <div className="principle-icon">{item.icon}</div>
+                                    <h3 className="principle-card-title">{item.title}</h3>
+                                </div>
                                 <ul className="principle-list">
                                     {item.points.map((point) => (
                                         <li key={point}>
