@@ -2,13 +2,15 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: clip;
 }
 
 .container {
-    max-width: 1000px;
-    margin:0;
-    padding:0px 30px 0px 30px;
-    width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding-left: 16px;
+  padding-right: 6px;
+  width: 100%;
 }
 
 /* ============================================
@@ -21,7 +23,7 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 8px 30px 8px 30px;
+  padding: 8px 0;
 }
 
 .header-container {
@@ -55,7 +57,7 @@
 .logo-icon img {
     width: 19rem;
     height: 57px;
-    margin-left: -55px;
+    margin-left: -22px;
     margin-top: 20px;
     padding: 0;
 }
@@ -165,32 +167,30 @@
 
 .hero-media {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
-  width: 50%;
-  margin: -50px;
+  width: 100%;
+  margin: 0;
 }
 
-    .hero-media img {
-        display: block;
-        width: 70%;
-        max-width: 450px;
-        min-height: 450px;
-        height: auto;
-        object-fit: contain;
-        margin-right: -50rem;
-    }
-
+.hero-media img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
+  margin-right: 0;
+}
 
 .hero-title {
-    font-size: 46px;
-    font-weight: 800;
-    line-height: 1.12;
-    color: var(--text-h);
-    padding-top: 0;
-    letter-spacing: -0.025em;
-    margin: 0;
-    width: 170%;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.12;
+  color: var(--text-h);
+  padding-top: 0;
+  letter-spacing: -0.025em;
+  margin: 0;
+  width: 100%;
 }
 
     .hero-title span {
@@ -252,12 +252,6 @@
 .btn-secondary:hover {
   border-color: #cbd5e1;
   background-color: #f8fafc;
-}
-
-.hero-footnote {
-  margin: 18px 0 0 0;
-  font-size: 12.5px;
-  color: var(--text-muted);
 }
 
 /* ============================================
@@ -501,7 +495,8 @@ h2.principles-title {
 
 @media (max-width: 768px) {
   .container {
-    padding: 0 12px;
+    padding-left: 12px;
+    padding-right: 6px;
   }
 
   .header-container {
@@ -536,6 +531,7 @@ h2.principles-title {
 
   .hero-title {
     font-size: 32px;
+    width: 100%;
   }
 
   .what-we-do,
