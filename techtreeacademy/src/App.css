@@ -26,12 +26,31 @@
   padding: 8px 0;
 }
 
+.nav-bar-cta-btn {
+    align-self: flex-start;
+    background-color: var(--accent);
+    color: #111827;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13.5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.nav-bar-cta-btn:hover {
+    background-color: var(--accent-hover);
+}
+
+
 .header-container {
-  height: 68px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
 }
 
 .logo {
@@ -54,9 +73,9 @@
     color: var(--text-h);
     letter-spacing: -0.01em;
 }
-.logo-icon img {
-    width: 19rem;
-    height: 57px;
+.logo-icon-nav-bar img {
+    width: 20rem;
+    height: auto;
     margin-left: -22px;
     margin-top: 20px;
     padding: 0;
@@ -415,21 +434,33 @@ h2.principles-title {
 }
 
 .footer-content {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
   gap: 48px;
   padding-bottom: 48px;
 }
 
-.footer-logo {
-  margin-bottom: 16px;
+.footer-brand {
+  max-width: 360px;
 }
 
+.footer-logo {
+  margin-bottom: 16px;
+  
+}
+
+.logo-icon-footer img {
+    width: 150px;
+    height: auto;
+}
+
+
 .footer-brand p {
-  font-size: 13px;
-  line-height: 1.65;
-  color: var(--text-muted);
-  margin: 0;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text-muted);
+    margin: 0;
 }
 
 .footer-column h4 {
@@ -450,10 +481,25 @@ h2.principles-title {
   gap: 10px;
 }
 
+.contact-cta-btn {
+    align-self: flex-start;
+    align-items: center;
+    background-color: var(--accent);
+    color: #111827;
+    border: none;
+    padding: 11px 5px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13.5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
 .footer-column a {
-  font-size: 13px;
-  color: var(--text);
-  transition: color 0.2s ease;
+    font-size: 13px;
+    color: var(--text);
+    transition: color 0.2s ease;
 }
 
 .footer-column a:hover {
@@ -559,7 +605,7 @@ h2.principles-title {
   }
 
   .footer-content {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 32px;
   }
 

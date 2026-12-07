@@ -275,13 +275,6 @@
   display: inline-flex;
 }
 
-.about-cta-card {
-  background-color: #ffffff;
-  border-radius: 16px;
-  padding: 32px;
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
-}
-
 .about-cta-card-title {
   font-size: 20px;
   font-weight: 700;

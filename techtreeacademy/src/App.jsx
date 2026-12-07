@@ -10,6 +10,7 @@ function getPageFromPath(pathname) {
   return normalized === '/about-us' ? 'about' : 'home'
 }
 
+
 function App() {
   const [activePage, setActivePage] = useState(() => getPageFromPath(window.location.pathname))
 
@@ -37,7 +38,7 @@ function App() {
       <header className="header">
         <div className="container header-container">
           <a href="/" className="logo" onClick={navigateTo('home')}>
-            <span className="logo-icon"><img src={LogoImage} alt="LogoImage" /></span>
+            <span className="logo-icon-nav-bar"><img src={LogoImage} alt="LogoImage" /></span>
           </a>
 
           <nav className="nav">
@@ -73,12 +74,9 @@ function App() {
             >
               Services
             </a>
-            <a
-              href="#contact-us"
-              className="nav-link"
-            >
-              Contact Us
-            </a>
+                      <button type="button" className="nav-bar-cta-btn">
+                          Contact Us →
+                      </button>
           </nav>
         </div>
       </header>
@@ -95,29 +93,42 @@ function App() {
           <div className="footer-content">
             <div className="footer-brand">
               <a href="/" className="logo footer-logo" onClick={navigateTo('home')}>
-                <span className="logo-icon"><img src={LogoImage} alt="LogoImage" /></span>
-                <span className="logo-text">TechTreeAcademy</span>
+                <span className="logo-icon-footer"><img src={LogoImage} alt="LogoImage" /></span>
               </a>
-              <p>Practical skills. Clear roadmaps.</p>
-              <p>Your next certification starts here.</p>
-            </div>
+                          <p>Your next certification starts here.</p> <br />
+                      </div>
+
+                      <div className="footer-column">
+                          <h4>Follow Us</h4>
+                          <ul>
+                              <li><a href="#youtube">YouTube channel ↗</a></li>
+                              <li><a href="#linkedin">LinkedIn ↗</a></li>
+                          </ul>
+                      </div>
 
             <div className="footer-column">
-              <h4>KNOW US</h4>
+              <h4>Quick Links</h4>
               <ul>
-                <li><a href="/" onClick={navigateTo('home')}>Home</a></li>
-                <li><a href="/#courses" onClick={navigateTo('home')}>Free Courses</a></li>
                 <li><a href="/about-us" className={`about-us-page${activePage === 'about' ? ' active' : ''}`} onClick={navigateTo('about')}>Meet Our Team / Why Us</a></li>
+                <li><a href="/#blogs">Blogs</a></li>
+                <li><a href="/#courses">Courses</a></li>
               </ul>
-            </div>
+             </div>
 
-            <div className="footer-column">
-              <h4>KEEP LEARNING</h4>
-              <ul>
-                <li><a href="#youtube">YouTube channel ↗</a></li>
-                <li><a href="#linkedin">LinkedIn ↗</a></li>
-              </ul>
-            </div>
+                     <div className="about-cta-card">
+                              <h3 className="about-cta-card-title">
+                                  Contact Us
+                              </h3>
+                              <p className="about-cta-card-text">
+                              Reach out to advance your own or your team's expertise in Cloud and AI.
+                              </p>
+                              <button type="button" className="contact-cta-btn">
+                                  info@techtreeacademy.com
+                              </button>
+                          </div>
+                      
+
+
           </div>
 
           <div className="footer-bottom">

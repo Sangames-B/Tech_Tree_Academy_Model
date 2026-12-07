@@ -3,8 +3,8 @@
    ============================================ */
 
 .hero-section {
-  background-color: var(--bg-subtle);
-  margin: -30px 0 -30px 0;
+    background: var(--bg-gradient);
+    margin: -30px 0 -30px 0;
 }
 
 .hero-grid {
@@ -236,7 +236,7 @@ h2.principles-title {
 }
 
 .principle-card {
-    background-color: var(--bg);
+    background: var(--bg-gradient);
     border: 1px solid var(--border-card);
     border-radius: 8px;
     padding: 24px;
@@ -367,14 +367,14 @@ section.about-cta-section {
 }
 
 .about-cta-card {
-  background: linear-gradient(135deg, rgba(0, 201, 167, 0.05) 0%, rgba(0, 201, 167, 0.02) 100%);
-  border: 1px solid rgba(0, 201, 167, 0.2);
-  border-radius: 12px;
+  
   padding: 36px 32px;
   text-align: left;
   display: flex;
   flex-direction: column;
   gap: 16px;
+  background: var(--bg);
+  border-left: 1px solid var(--text-muted);
 }
 
 .about-cta-card-title {
@@ -398,7 +398,7 @@ section.about-cta-section {
   background-color: var(--accent);
   color: #111827;
   border: none;
-  padding: 11px 20px;
+  padding: 11px 0px;
   border-radius: 6px;
   font-weight: 600;
   font-size: 13.5px;

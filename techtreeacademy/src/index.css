@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
+    --bg-gradient: linear-gradient(135deg, #e0e7ff 0%, #ede9fe 50%, #f3e8dc 100%);
     --bg: #ffffff;
     --bg-subtle: #f8fafc;
     --bg-mint: #eefaf7;

@@ -230,10 +230,7 @@ function AboutUs() {
         <div className="container">
           <div className="about-cta-banner">
             <div className="about-cta-left">
-              <h2 className="about-cta-title">Why we are the right fit for you
-
-
-                              ?</h2>
+              <h2 className="about-cta-title">Why we are the right fit for you?</h2>
               <p className="about-cta-subtitle">
                 We design our training for people who wish for their uplift in Cloud and AI
               </p>
