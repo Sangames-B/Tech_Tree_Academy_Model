@@ -125,7 +125,7 @@
 
 .what-we-do {
   background-color: var(--bg);
-  padding: 40px 0 80px;
+  padding: 40px 0 60px;
 }
 
 .section-label {
@@ -182,7 +182,8 @@
 }
 
 .feature-card p {
-  font-size: 13.5px;
+  font-size: 15px;
+  font-weight: 450;
   line-height: 1.6;
   color: var(--text-muted);
   margin: 0;
@@ -217,8 +218,9 @@ h2.principles-title {
 
 .principles-subtitle {
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.8;
   color: var(--text-muted);
+  font-weight: 450;
   margin: 10px 0 30px 0;
 }
 
@@ -229,20 +231,24 @@ h2.principles-title {
   margin-top: 32px;
 }
 
+.principle-card-header {
+    padding-bottom: -10px;
+}
+
 .principle-card {
-  background-color: var(--bg);
-  border: 1px solid var(--border-card);
-  border-radius: 8px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
+    background-color: var(--bg);
+    border: 1px solid var(--border-card);
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
 }
 
 .principle-card > div:first-child {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: -5px;
 }
 
 .principle-icon {
@@ -275,13 +281,15 @@ h2.principles-title {
   gap: 12px;
 }
 
-.principle-list li {
-  display: flex;
-  gap: 10px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-muted);
-}
+    .principle-list li {
+        display: flex;
+        gap: 10px;
+        margin-top: 0px;
+        font-size: 14px;
+        font-weight: 450;
+        line-height: 1.6;
+        color: var(--text-muted);
+    }
 
 .principle-check {
   flex-shrink: 0;

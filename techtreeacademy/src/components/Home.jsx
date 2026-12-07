@@ -159,11 +159,13 @@ export default function Home({ Logo }) {
                     <div className="principles-grid">
                         {PRINCIPLES.map((item) => (
                             <div key={item.title} className="principle-card">
-                                <div>
+                                <div className="principle-card-header">                                    
                                     <div className="principle-icon">{item.icon}</div>
                                     <h3 className="principle-card-title">{item.title}</h3>
                                 </div>
+                                
                                 <ul className="principle-list">
+                                
                                     {item.points.map((point) => (
                                         <li key={point}>
                                             <span className="principle-check">
@@ -179,67 +181,7 @@ export default function Home({ Logo }) {
                 </div>
             </section>
 
-            {/* Why We Are The Right Fit / CTA */}
-            <section className="about-cta-section">
-                <div className="container">
-                    <div className="about-cta-banner">
-                        <div className="about-cta-left">
-                            <h2 className="about-cta-title">Why we are the right fit for you?</h2>
-                            <p className="about-cta-subtitle">
-                                We design our training for people who wish for their uplift in Cloud and AI
-                            </p>
-                            <ul className="fit-list">
-                                {FIT_REASONS.map((reason) => (
-                                    <li key={reason} className="fit-item">
-                                        <span className="fit-icon">
-                                            <CheckCircleIcon />
-                                        </span>
-                                        <span>{reason}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-
-                        <div className="about-cta-card">
-                            <h3 className="about-cta-card-title">
-                                Are you preparing for your upcoming Certification Exam???
-                            </h3>
-                            <p className="about-cta-card-text">
-                                Jump straight into our Cloud and AI Certification Courses and learn at
-                                your own pace
-                            </p>
-                            <button type="button" className="about-cta-btn">
-                                View Course →
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Free Course Library & CTA Section */}
-            <section id="courses" className="course-library-section">
-                <div className="container">
-                    <div className="course-library-header">
-                        <span className="section-label">THE FREE COURSE LIBRARY</span>
-                        <h2 className="section-title">
-                            Pick a path. Press play. Make progress.
-                        </h2>
-                        <p className="section-description">
-                            Complete playlists, organized around your next certification.
-                        </p>
-                    </div>
-
-                    <div className="cta-banner">
-                        <div className="cta-content">
-                            <h3>Your next milestone is one lesson away.</h3>
-                            <p>Find your certification path and start learning with us—for free.</p>
-                        </div>
-                        <button type="button" className="btn-primary cta-button-large">
-                            Explore Free Courses →
-                        </button>
-                    </div>
-                </div>
-            </section>
+            
         </>
     )
 }
