@@ -1,0 +1,507 @@
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+.hero-section {
+  background-color: var(--bg-subtle);
+  margin: -30px 0 -30px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 6vw, 96px);
+}
+
+.hero-content {
+  max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 0;
+  text-align: left;
+}
+
+.hero-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  margin: -50px;
+}
+
+.hero-media img {
+  display: block;
+  width: 70%;
+  max-width: 450px;
+  min-height: 450px;
+  height: auto;
+  object-fit: contain;
+  margin-right: -50rem;
+}
+
+.hero-title {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.12;
+  color: var(--text-h);
+  padding-top: 0;
+  letter-spacing: -0.025em;
+  margin: 0;
+  width: 170%;
+}
+
+.hero-title span {
+  color: var(--teal);
+}
+
+.hero-description {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.hero-description p {
+  margin: 0;
+}
+
+.hero-buttons {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #111827;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: var(--text-h);
+  border: 1px solid var(--border-btn);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
+}
+
+.hero-footnote {
+  margin: 18px 0 0 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   WHAT WE DO SECTION
+   ============================================ */
+
+.what-we-do {
+  background-color: var(--bg);
+  padding: 40px 0 80px;
+}
+
+.section-label {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--teal);
+  display: block;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+  margin: 8px 0 0 0;
+}
+
+.features-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  padding: 28px 26px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.feature-number {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--teal);
+  margin-bottom: 16px;
+}
+
+.feature-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-h);
+  margin: 0 0 12px 0;
+}
+
+.feature-card p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ============================================
+   What we Stand For Section
+   ============================================ */
+
+section.about-principles {
+  background-color: var(--bg-subtle);
+  padding: 50px 0 80px;
+}
+
+p.principles-eyebrow {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--teal);
+  margin-bottom: 20px;
+  text-transform: none;
+}
+
+h2.principles-title {
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+  margin-bottom: 10px;
+}
+
+.principles-subtitle {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 10px 0 30px 0;
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.principle-card {
+  background-color: var(--bg);
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.principle-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-subtle);
+  border-radius: 50%;
+  margin-bottom: 16px;
+  color: var(--teal);
+}
+
+.principle-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0 0 12px 0;
+}
+
+.principle-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.principle-list li {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.principle-check {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--teal);
+  margin-top: 2px;
+}
+
+/* ============================================
+   Why We Are The Right Fit / CTA
+   ============================================ */
+
+section.about-cta-section {
+  background-color: var(--bg);
+  padding: 72px 0 80px;
+}
+
+.about-cta-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-cta-left {
+  max-width: 500px;
+}
+
+.about-cta-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+  margin: 0 0 16px 0;
+}
+
+.about-cta-subtitle {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0 0 24px 0;
+}
+
+.fit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fit-item {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.fit-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--teal);
+  margin-top: 2px;
+}
+
+.about-cta-card {
+  background: linear-gradient(135deg, rgba(0, 201, 167, 0.05) 0%, rgba(0, 201, 167, 0.02) 100%);
+  border: 1px solid rgba(0, 201, 167, 0.2);
+  border-radius: 12px;
+  padding: 36px 32px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-cta-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--text-h);
+  margin: 0;
+}
+
+.about-cta-card-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.about-cta-btn {
+  align-self: flex-start;
+  background-color: var(--accent);
+  color: #111827;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13.5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.about-cta-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+/* ============================================
+   FREE COURSE LIBRARY & CTA SECTION
+   ============================================ */
+
+.course-library-section {
+  background-color: var(--bg-subtle);
+  padding: 72px 0 80px;
+}
+
+.course-library-header {
+  margin-bottom: 44px;
+}
+
+.section-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 10px 0 0 0;
+}
+
+.cta-banner {
+  margin-top: 44px;
+  background-color: var(--bg-mint);
+  border-radius: 10px;
+  padding: 44px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--text-h);
+  margin: 0 0 8px 0;
+}
+
+.cta-content p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.cta-button-large {
+  padding: 12px 22px;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-media {
+    justify-content: flex-start;
+    margin-top: 0;
+  }
+
+  .hero-title {
+    font-size: 32px;
+    width: 100%;
+  }
+
+  .what-we-do,
+  .course-library-section {
+    padding: 56px 0 64px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cta-banner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 24px;
+    gap: 24px;
+  }
+}

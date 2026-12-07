@@ -1,6 +1,6 @@
 import './AboutUs.css'
-import balachandranImg from './assets/Balachandran_R.png'
-import sangameswaranImg from './assets/Sangameswaran_B.png'
+import balachandranImg from '../assets/Balachandran_R.png'
+import sangameswaranImg from '../assets/Sangameswaran_B.png'
 
 const PRINCIPLES = [
   {
